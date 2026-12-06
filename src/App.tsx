@@ -8,7 +8,6 @@ import { ServicesSection } from './components/ServicesSection';
 import { ApplicationsGallery } from './components/ApplicationsGallery';
 import { TechStackSection } from './components/TechStackSection';
 import { AboutSection } from './components/AboutSection';
-import { TestimonialsSection } from './components/TestimonialsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { AppDetailModal } from './components/AppDetailModal';
@@ -121,9 +120,6 @@ const PortfolioContent: React.FC = () => {
           onOpenEstimator={() => setIsEstimatorOpen(true)}
           onNavigate={handleNavigate}
         />
-
-        {/* CLIENT TESTIMONIALS & RESULTS */}
-        <TestimonialsSection />
 
         {/* CONTACT & RFP FORM */}
         <ContactSection onSuccessToast={showToast} />

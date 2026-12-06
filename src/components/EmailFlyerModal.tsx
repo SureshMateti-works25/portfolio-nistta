@@ -46,7 +46,7 @@ DOMAIN EXPERTISE & RECENT 2026 DELIVERIES:
 • Logistics & Utilities: TransFlow Enterprise (LaaS + AI ETA), TIGAS Gas Distribution Platform
 • Property & Living: Aparts360 (Autonomous Housing Society ERP), Real Estate 3D Portals, RR Constructions & GSR Engineering
 • CRM & Automation: WaCRM (Self-Hosted WhatsApp Business CRM & No-Code Pipelines)
-• Healthcare & Clinical: Sahaya (Offline-First Autism Clinical AI), Excelicare, CareMatrix EHR, LabPulse LIMS
+• Healthcare & Clinical: Sahaya (Offline-First Autism Clinical AI), CareMatrix EHR, LabPulse LIMS, OmniClinic
 • Retail, F&B & Lifestyle: AromaCraft Cafe & Bistro (POS/KDS/CMS), Numaish Bazaar 2027 PWA, WebkitFx v2, Salons, Nail Studios, Gyms & School ERPs
 
 Explore our live portfolio & interactive architecture blueprints:

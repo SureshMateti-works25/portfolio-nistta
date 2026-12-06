@@ -351,44 +351,7 @@ export const applicationsData: Application[] = [
     repoUrl: 'https://github.com/SureshMateti-works25/exhibition-hub'
   },
 
-  // 10. EXCELICARE WEBSITE
-  {
-    id: 'nistta-excelicare',
-    title: 'Excelicare Healthcare Platform',
-    tagline: 'Enterprise Healthcare Web Presence, WordPress Integration & Lead Workflows',
-    domain: 'Hospital & Clinical IT',
-    category: 'Healthcare',
-    industryId: 'hospital-management',
-    serviceType: ['Website', 'Web SaaS'],
-    description: 'Production healthcare enterprise website and CMS integration for Excelicare—featuring clean clinical information architecture, WordPress handover workflows, secure form submission handlers, and automated deployment pipelines.',
-    heroImage: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Enterprise healthcare product & clinical solution architecture',
-      'Seamless static-to-WordPress CMS handover & theme integration',
-      'Hardened form submission handlers & HIPAA-conscious lead capture',
-      'Automated CI/CD deployment workflows & SEO optimization'
-    ],
-    techStack: ['HTML5', 'CSS3', 'JavaScript', 'WordPress CMS', 'CI/CD Pipelines'],
-    clientImpact: [
-      { metric: '98+', label: 'Core Web Vitals Score' },
-      { metric: 'CMS Ready', label: 'Seamless WordPress Handover' },
-      { metric: 'Zero-Downtime', label: 'Automated Deployments' }
-    ],
-    architecture: {
-      client: 'Standards-compliant semantic HTML5/CSS3 & WordPress custom theme',
-      backend: 'Hardened form handler endpoints & WordPress REST integration',
-      database: 'MySQL / WordPress CMS content repository',
-      aiCloud: 'Automated build, minification & deployment workflow'
-    },
-    isRecent: true,
-    releaseDate: 'Nov 2026',
-    repoUrl: 'https://github.com/SureshMateti-works25/excelicare-website'
-  },
-
-  // 11. WEBKITFX V2 & NS HANDLOOMS
+  // 10. WEBKITFX V2 & NS HANDLOOMS
   {
     id: 'nistta-webkitfx',
     title: 'WebkitFx v2 & NS Handlooms',

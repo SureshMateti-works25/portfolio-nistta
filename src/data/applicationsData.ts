@@ -83,16 +83,16 @@ export const applicationsData: Application[] = [
     repoUrl: 'https://github.com/SureshMateti-works25/wacrm'
   },
 
-  // 3. TIGAS (GAS DISTRIBUTION & ENERGY)
+  // 3. GAS DISTRIBUTION & ENERGY PLATFORM
   {
-    id: 'nistta-tigas',
-    title: 'TIGAS Enterprise Gas Platform',
+    id: 'nistta-gasconnect',
+    title: 'Nistta GasConnect Distribution Suite',
     tagline: 'Modern Gas Distribution, Agency Portal & Cylinder Operations Suite',
     domain: 'Gas Distribution & Energy',
     category: 'Logistics',
     industryId: 'gas-distribution',
     serviceType: ['Website', 'Web SaaS', 'Mobile App'],
-    description: 'A high-performance Next.js digital platform and operational suite engineered for TIGAS gas distribution operations—unifying customer refill portals, dealer onboarding, safety compliance, and dispatch workflows.',
+    description: 'A high-performance Next.js digital platform and operational suite engineered for LPG and industrial gas distribution—unifying customer refill portals, dealer onboarding, safety compliance, and dispatch workflows.',
     heroImage: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1508873696983-2df5293cb395?auto=format&fit=crop&w=800&q=80'
@@ -118,8 +118,7 @@ export const applicationsData: Application[] = [
     },
     isFlagship: true,
     isRecent: true,
-    releaseDate: 'Dec 2026',
-    repoUrl: 'https://github.com/SureshMateti-works25/tigassite'
+    releaseDate: 'Dec 2026'
   },
 
   // 4. SAHAYA (AUTISM & CLINICAL CARE)
@@ -239,25 +238,25 @@ export const applicationsData: Application[] = [
     repoUrl: 'https://github.com/SureshMateti-works25/cafe'
   },
 
-  // 7. RR CONSTRUCTIONS & ENGINEERING WORKS
+  // 7. CONSTRUCTION & CIVIL ENGINEERING PLATFORM
   {
-    id: 'nistta-rr-constructions',
-    title: 'RR Constructions & Engineering',
-    tagline: 'Modern Civil Engineering Web Platform with Interactive Flyer & Cost Estimator',
+    id: 'nistta-civicbuild',
+    title: 'Nistta CivicBuild — Construction & Estimator OS',
+    tagline: 'Civil Engineering Web Platform with Interactive BOQ, Digital Flyer & Cost Estimator',
     domain: 'Constructions & Civil Contracting',
-    category: 'Real Estate',
+    category: 'Engineering',
     industryId: 'constructions',
     serviceType: ['Website', 'Web SaaS'],
-    description: 'A modern, high-performance engineering web platform and digital flyer showcase built with React 19, TypeScript, and Tailwind CSS for RR Constructions & Engineering Works—featuring interactive service accordions, project showcases, and an instant construction cost estimator.',
+    description: 'A modern, high-performance engineering web platform and digital estimator built with React 19, TypeScript, and Tailwind CSS—featuring interactive civil engineering service accordions, B2B RFQ workflows, BOQ tracking, and an instant construction cost estimator.',
     heroImage: 'https://images.unsplash.com/photo-1541888946425-d0fbb18f15f6?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80'
     ],
     features: [
       'Interactive civil & structural engineering service accordions',
-      'Built-in interactive project cost & material estimator for clients',
-      'Shareable digital flyer & company profile generator',
-      'High-conversion inquiry & tender consultation pipeline',
+      'Built-in interactive project cost & BOQ material estimator for clients',
+      'Shareable digital flyer & B2B RFQ tender intake pipeline',
+      'Technical specification datasheets & compliance certification vault',
       'Blazing-fast React 19 + Vite production bundle'
     ],
     techStack: ['React 19', 'TypeScript', 'Tailwind CSS', 'Vite', 'Lucide Icons'],
@@ -273,57 +272,19 @@ export const applicationsData: Application[] = [
       aiCloud: 'Global CDN edge hosting with instant SSL & SEO schema'
     },
     isRecent: true,
-    releaseDate: 'Nov 2026',
-    repoUrl: 'https://github.com/SureshMateti-works25/rr-constructions-engineering-works'
+    releaseDate: 'Nov 2026'
   },
 
-  // 8. GSR ENGINEERING SOLUTIONS
-  {
-    id: 'nistta-gsr-engineering',
-    title: 'GSR Engineering Solutions',
-    tagline: 'Industrial Engineering, Precision Fabrication & Infrastructure Portal',
-    domain: 'Industrial Engineering',
-    category: 'Engineering',
-    industryId: 'constructions',
-    serviceType: ['Website', 'Web SaaS'],
-    description: 'Enterprise corporate web platform and capability showcase for GSR Engineering Solutions—highlighting industrial fabrication, turnkey plant engineering, quality certifications, and B2B RFQ workflows.',
-    heroImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'B2B engineering capability matrix & precision fabrication showcase',
-      'Technical specification datasheets & compliance certification vault',
-      'Streamlined Request-for-Quote (RFQ) intake for industrial clients',
-      'Responsive dark/light industrial aesthetic built for desktop & mobile'
-    ],
-    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
-    clientImpact: [
-      { metric: 'B2B RFQ', label: 'Streamlined Tender Intake' },
-      { metric: '<1s', label: 'Global Page Load' },
-      { metric: '100%', label: 'Mobile Field Readiness' }
-    ],
-    architecture: {
-      client: 'React + TypeScript SPA optimized with Vite',
-      backend: 'Automated B2B RFQ & specification routing',
-      database: 'Typed engineering portfolio & certification catalog',
-      aiCloud: 'Edge-deployed static asset delivery'
-    },
-    isRecent: true,
-    releaseDate: 'Nov 2026',
-    repoUrl: 'https://github.com/SureshMateti-works25/gsr-engineering-solutions'
-  },
-
-  // 9. NUMAISH BAZAAR / EXHIBITION HUB
+  // 8. EXHIBITION HUB PWA
   {
     id: 'nistta-exhibition-hub',
-    title: 'Numaish Bazaar 2027 (Exhibition Hub)',
+    title: 'Nistta Exhibition Hub PWA',
     tagline: 'Mobile-First Exhibition PWA: Digital Stall Onboarding, Interactive Map & Ordering',
     domain: 'Retail & Large-Scale Events',
     category: 'Retail',
     industryId: 'grocery',
     serviceType: ['Mobile App', 'Web SaaS', 'Website'],
-    description: 'A trendy, mobile-first Progressive Web App (PWA) engineered for the All India Industrial Exhibition Society. Replaces legacy PDF stall forms with a digital onboarding pipeline, daily live story drops, an interactive grounds map, and zero-waiting stall pickup or delivery.',
+    description: 'A trendy, mobile-first Progressive Web App (PWA) engineered for large-scale exhibitions and trade fairs. Replaces legacy PDF stall forms with a digital onboarding pipeline, daily live story drops, an interactive grounds map, and zero-waiting stall pickup or delivery.',
     heroImage: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80'
@@ -351,23 +312,23 @@ export const applicationsData: Application[] = [
     repoUrl: 'https://github.com/SureshMateti-works25/exhibition-hub'
   },
 
-  // 10. WEBKITFX V2 & NS HANDLOOMS
+  // 9. WEBKITFX V2 STOREFRONT ENGINE
   {
     id: 'nistta-webkitfx',
-    title: 'WebkitFx v2 & NS Handlooms',
-    tagline: 'JSON-Driven UI Core Engine, React Renderer & Artisanal Saree E-Commerce',
+    title: 'Nistta WebkitFx v2 — JSON Storefront Engine',
+    tagline: 'JSON-Driven UI Core Engine, React Renderer & Artisanal Retail E-Commerce',
     domain: 'Retail & E-Commerce Engines',
     category: 'Retail',
     industryId: 'grocery',
     serviceType: ['Web SaaS', 'Website'],
-    description: 'A proprietary JSON-driven UI core engine and React renderer powering rapid e-commerce storefronts—including the NS Handlooms & Sarees digital commerce platform with dynamic catalog rendering and instant theme composition.',
+    description: 'A proprietary JSON-driven UI core engine and React renderer powering rapid e-commerce storefronts—enabling artisanal textile and retail brands to launch dynamic catalogs with instant theme composition.',
     heroImage: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80'
     ],
     features: [
       'Declarative JSON core engine rendering full React storefronts dynamically',
-      'High-resolution artisanal saree & handloom catalog with instant filtering',
+      'High-resolution artisanal retail catalog with instant filtering',
       'Composable design tokens & multi-brand white-label theming',
       'Lightweight runtime with rapid iteration from JSON spec to live UI'
     ],
@@ -380,8 +341,8 @@ export const applicationsData: Application[] = [
     architecture: {
       client: 'React renderer consuming declarative JSON UI schemas',
       backend: 'Catalog & schema API serving brand-specific storefront configs',
-      database: 'Structured product SKU, weave & pricing catalog',
-      aiCloud: 'Edge CDN asset optimization for high-res textile photography'
+      database: 'Structured product SKU, variants & pricing catalog',
+      aiCloud: 'Edge CDN asset optimization for high-res product photography'
     },
     isRecent: true,
     releaseDate: 'Dec 2026',

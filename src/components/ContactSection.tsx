@@ -232,7 +232,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onSuccessToast }
                         type="text"
                         value={formData.company}
                         onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                        placeholder="Apex Health / Horizon Builders"
+                        placeholder="Enterprise Health / Construction Group"
                         className={`w-full px-4 py-2.5 rounded-xl text-xs font-medium border focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all ${
                           theme === 'light'
                             ? 'bg-slate-50 border-slate-200 text-slate-900 placeholder-slate-400'

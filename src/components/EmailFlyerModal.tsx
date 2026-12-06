@@ -43,11 +43,11 @@ CORE SOFTWARE SERVICES:
 • AI Services & Agents (Autonomous Agents, Private RAG, Document OCR, Computer Vision)
 
 DOMAIN EXPERTISE & RECENT 2026 DELIVERIES:
-• Logistics & Utilities: TransFlow Enterprise (LaaS + AI ETA), TIGAS Gas Distribution Platform
-• Property & Living: Aparts360 (Autonomous Housing Society ERP), Real Estate 3D Portals, RR Constructions & GSR Engineering
+• Logistics & Utilities: TransFlow Enterprise (LaaS + AI ETA), GasConnect Distribution Platform
+• Property & Living: Aparts360 (Autonomous Housing Society ERP), Real Estate 3D Portals, CivicBuild Construction Estimator
 • CRM & Automation: WaCRM (Self-Hosted WhatsApp Business CRM & No-Code Pipelines)
 • Healthcare & Clinical: Sahaya (Offline-First Autism Clinical AI), CareMatrix EHR, LabPulse LIMS, OmniClinic
-• Retail, F&B & Lifestyle: AromaCraft Cafe & Bistro (POS/KDS/CMS), Numaish Bazaar 2027 PWA, WebkitFx v2, Salons, Nail Studios, Gyms & School ERPs
+• Retail, F&B & Lifestyle: AromaCraft Cafe & Bistro (POS/KDS/CMS), Exhibition Hub PWA, WebkitFx v2, Salons, Nail Studios, Gyms & School ERPs
 
 Explore our live portfolio & interactive architecture blueprints:
 https://portfolio.nistta.com

@@ -56,7 +56,7 @@ export interface Application {
   title: string;
   tagline: string;
   domain: string;
-  category: 'Healthcare' | 'Real Estate' | 'Food & Beverage' | 'Logistics' | 'Retail' | 'Lifestyle' | 'Education' | 'AI Tools';
+  category: 'Healthcare' | 'Real Estate' | 'Food & Beverage' | 'Logistics' | 'Retail' | 'Lifestyle' | 'Education' | 'AI Tools' | 'Engineering' | 'CRM & Automation';
   industryId: string;
   serviceType: ('Website' | 'Web SaaS' | 'Mobile App' | 'AI Automation')[];
   description: string;
@@ -75,6 +75,9 @@ export interface Application {
     aiCloud: string;
   };
   isFlagship?: boolean;
+  isRecent?: boolean;
+  releaseDate?: string;
+  repoUrl?: string;
 }
 
 export interface Testimonial {

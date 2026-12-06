@@ -16,6 +16,7 @@ import {
   Globe, 
   Cpu, 
   Calculator,
+  Mail,
   ShieldCheck,
   Stethoscope,
   Scissors,
@@ -27,10 +28,11 @@ import {
 interface NavbarProps {
   onOpenSearch: () => void;
   onOpenEstimator: () => void;
+  onOpenFlyer: () => void;
   onNavigate: (sectionId: string) => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch, onOpenEstimator, onNavigate }) => {
+export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch, onOpenEstimator, onOpenFlyer, onNavigate }) => {
   const { theme, toggleTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -350,7 +352,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch, onOpenEstimator, o
               className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-full bg-gradient-to-r from-amber-500/20 to-orange-500/20 text-amber-400 border border-amber-500/40 hover:bg-amber-500/30 transition-all shadow-sm"
             >
               <Calculator className="w-3.5 h-3.5" />
-              <span>Cost Estimator</span>
+              <span>Estimator</span>
+            </button>
+
+            {/* DIGITAL FLYER CTA */}
+            <button
+              type="button"
+              onClick={onOpenFlyer}
+              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-full bg-gradient-to-r from-emerald-500/15 to-cyan-500/15 text-emerald-400 border border-emerald-500/35 hover:bg-emerald-500/25 transition-all shadow-sm"
+            >
+              <Mail className="w-3.5 h-3.5" />
+              <span>Email Flyer</span>
             </button>
           </nav>
 
@@ -446,6 +458,20 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch, onOpenEstimator, o
                 className="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold shadow"
               >
                 Estimate
+              </button>
+            </div>
+
+            <div className="p-3 rounded-2xl bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 border border-emerald-500/20 flex items-center justify-between">
+              <div>
+                <div className="text-xs font-bold text-emerald-400">Share Nistta Flyer</div>
+                <div className="text-xs opacity-80">HTML Email &amp; Capabilities Deck</div>
+              </div>
+              <button
+                type="button"
+                onClick={() => { setMobileMenuOpen(false); onOpenFlyer(); }}
+                className="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold shadow"
+              >
+                Open Flyer
               </button>
             </div>
 

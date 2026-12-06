@@ -7,6 +7,7 @@ import {
   ShieldCheck, 
   Zap, 
   Calculator,
+  Mail,
   Flame,
   Stethoscope,
   Building2,
@@ -16,11 +17,12 @@ import { companyStats } from '../data/testimonialsData';
 
 interface HeroProps {
   onOpenEstimator: () => void;
+  onOpenFlyer: () => void;
   onNavigate: (id: string) => void;
   onSelectApp: (appId: string) => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onOpenEstimator, onNavigate, onSelectApp }) => {
+export const Hero: React.FC<HeroProps> = ({ onOpenEstimator, onOpenFlyer, onNavigate, onSelectApp }) => {
   const { theme } = useTheme();
 
   return (
@@ -135,12 +137,15 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEstimator, onNavigate, onSelec
 
               <button
                 type="button"
-                onClick={() => onNavigate('industries')}
-                className={`w-full sm:w-auto px-5 py-4 rounded-xl font-semibold text-sm transition-colors ${
-                  theme === 'light' ? 'text-indigo-600 hover:text-indigo-700' : 'text-slate-300 hover:text-white'
+                onClick={onOpenFlyer}
+                className={`w-full sm:w-auto px-5 py-4 rounded-xl font-bold text-sm border flex items-center justify-center gap-2 transition-all ${
+                  theme === 'light'
+                    ? 'bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100'
+                    : 'bg-emerald-500/10 border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20'
                 }`}
               >
-                Browse 15+ Industries →
+                <Mail className="w-4 h-4" />
+                <span>Share Email Flyer</span>
               </button>
             </div>
 
@@ -228,24 +233,31 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEstimator, onNavigate, onSelec
                   <div className="space-y-2">
                     {[
                       {
-                        title: 'Nistta PropNex 3D',
-                        domain: 'Real Estate & Virtual Tours',
-                        metric: '+52% Pre-Sales',
-                        appId: 'nistta-propnex',
-                        color: 'text-amber-400 bg-amber-500/10 border-amber-500/20'
-                      },
-                      {
-                        title: 'Nistta VayuGas & FleetTransit',
-                        domain: 'Gas Distribution & Logistics TMS',
-                        metric: '-22% Fuel Cost',
-                        appId: 'nistta-vayugas',
+                        title: 'TransFlow Enterprise (LaaS)',
+                        domain: 'Multi-Partner Logistics & AI ETA',
+                        metric: 'Dec 2026',
+                        appId: 'transflow-enterprise',
                         color: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20'
                       },
                       {
-                        title: 'Nistta GlowCraft & StudioOS',
-                        domain: 'Salons, Nail Boutiques & Gyms',
-                        metric: '3.8x Rebooking',
-                        appId: 'nistta-glowcraft',
+                        title: 'Aparts360 — Autonomous Society ERP',
+                        domain: 'Housing Society & AI Accounting',
+                        metric: 'Nov 2026',
+                        appId: 'nistta-aparts360',
+                        color: 'text-amber-400 bg-amber-500/10 border-amber-500/20'
+                      },
+                      {
+                        title: 'WaCRM — WhatsApp Business CRM',
+                        domain: 'Shared Inbox & Sales Pipelines',
+                        metric: 'Dec 2026',
+                        appId: 'nistta-wacrm',
+                        color: 'text-cyan-400 bg-cyan-500/10 border-cyan-500/20'
+                      },
+                      {
+                        title: 'AromaCraft Cafe & Bistro OS',
+                        domain: 'Table QR, KDS, POS & No-Code CMS',
+                        metric: 'Nov 2026',
+                        appId: 'nistta-aromacraft',
                         color: 'text-pink-400 bg-pink-500/10 border-pink-500/20'
                       }
                     ].map((item, idx) => (

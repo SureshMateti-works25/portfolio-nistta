@@ -59,7 +59,7 @@ export const solutionsData: Solution[] = [
     impactMetric: '22% Lower Fleet Fuel Expenditure',
     accentColor: 'from-emerald-500 to-teal-600',
     image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
-    featuredApp: 'nistta-vayugas'
+    featuredApp: 'transflow-enterprise'
   },
   {
     id: 'lifestyle-salonos',
@@ -99,7 +99,7 @@ export const solutionsData: Solution[] = [
     impactMetric: '35% Faster Table Turnover & 99.4% Order Accuracy',
     accentColor: 'from-violet-500 to-purple-600',
     image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80',
-    featuredApp: 'nistta-aromaflow'
+    featuredApp: 'nistta-aromacraft'
   },
   {
     id: 'edusphere-cloud',

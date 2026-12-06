@@ -1,7 +1,435 @@
 import type { Application } from '../types';
 
 export const applicationsData: Application[] = [
-  // 1. HOSPITAL MANAGEMENT
+  // ============================================================================
+  // RECENTLY DELIVERED ENTERPRISE PROJECTS (NOV – DEC 2026)
+  // ============================================================================
+
+  // 1. TRANSFLOW ENTERPRISE
+  {
+    id: 'transflow-enterprise',
+    title: 'TransFlow Enterprise (LaaS)',
+    tagline: 'Multi-Partner Transportation & Plug-and-Play Logistics-as-a-Service Platform',
+    domain: 'Transport Agency & Logistics',
+    category: 'Logistics',
+    industryId: 'transport-agency',
+    serviceType: ['Web SaaS', 'Mobile App', 'AI Automation'],
+    description: 'An enterprise Logistics-as-a-Service (LaaS) monorepo supporting multi-tenant partner fleets with drivers, cleaners, vehicles, odometer logs, and automated plug-and-play domain integrations for Saree/Retail, LPG Gas Agencies, and Grocery cargo.',
+    heroImage: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Multi-tenant partner fleet management (Drivers, Cleaners, Labours, Vehicles & Repairs)',
+      'Plug-and-play order ingestion API (/v1/integrations/orders) for Retail, Gas & Grocery',
+      'Omnichannel lifecycle alerts (ORDER_REGISTERED -> DRIVER_ASSIGNED -> DELIVERED)',
+      'White-labeled live customer consignment tracking portal (/track/[orderId])',
+      'Python FastAPI AI ETA & delay risk prediction microservice'
+    ],
+    techStack: ['TypeScript', 'Next.js', 'Python FastAPI', 'PostgreSQL', 'Redis', 'REST APIs', 'Docker'],
+    clientImpact: [
+      { metric: '100%', label: 'Real-Time Fleet Visibility' },
+      { metric: 'AI ETA', label: 'Delay Risk Prediction' },
+      { metric: 'Multi-Domain', label: 'Plug-and-Play LaaS API' }
+    ],
+    architecture: {
+      client: 'Next.js white-labeled live tracking portal & partner fleet dispatch console',
+      backend: 'TypeScript API gateway + Python FastAPI AI ETA & delay risk microservice',
+      database: 'PostgreSQL multi-tenant fleet ledger with odometer & repair telemetry',
+      aiCloud: 'Containerized monorepo with automated webhook & omnichannel notification pipelines'
+    },
+    isFlagship: true,
+    isRecent: true,
+    releaseDate: 'Dec 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/transflow-enterprise'
+  },
+
+  // 2. WACRM (WHATSAPP BUSINESS CRM)
+  {
+    id: 'nistta-wacrm',
+    title: 'WaCRM — WhatsApp Business CRM',
+    tagline: 'Enterprise Shared Inbox, Sales Pipelines, Broadcasts & No-Code Automations',
+    domain: 'CRM & Omnichannel Automation',
+    category: 'CRM & Automation',
+    industryId: 'property-dealers',
+    serviceType: ['Web SaaS', 'AI Automation'],
+    description: 'A self-hostable enterprise CRM built on the official WhatsApp Business API. Unifies multi-agent shared inboxes, contact segmentation, visual sales pipelines, bulk campaign broadcasts, and no-code workflow automations.',
+    heroImage: 'https://images.unsplash.com/photo-1611746872915-64382b5c76da?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Multi-agent shared WhatsApp inbox with assignment, tags & internal notes',
+      'Visual Kanban sales pipelines synced directly with customer conversations',
+      'High-throughput template broadcasts with delivery & read analytics',
+      'No-code automation builder for instant lead qualification & drip follow-ups',
+      'Official WhatsApp Business API webhook processing with zero vendor lock-in'
+    ],
+    techStack: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'WhatsApp Cloud API', 'Tailwind CSS'],
+    clientImpact: [
+      { metric: '3.2x', label: 'Faster Lead Response' },
+      { metric: '98%', label: 'Message Open Rate' },
+      { metric: '100%', label: 'Self-Hosted Data Ownership' }
+    ],
+    architecture: {
+      client: 'Next.js App Router real-time shared inbox & visual automation flow builder',
+      backend: 'Serverless API routes & Supabase Edge Functions for WhatsApp webhooks',
+      database: 'Supabase PostgreSQL with Row-Level Security (RLS) & real-time subscriptions',
+      aiCloud: 'Vercel / Self-hosted Docker deployment with Meta Cloud API integration'
+    },
+    isFlagship: true,
+    isRecent: true,
+    releaseDate: 'Dec 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/wacrm'
+  },
+
+  // 3. TIGAS (GAS DISTRIBUTION & ENERGY)
+  {
+    id: 'nistta-tigas',
+    title: 'TIGAS Enterprise Gas Platform',
+    tagline: 'Modern Gas Distribution, Agency Portal & Cylinder Operations Suite',
+    domain: 'Gas Distribution & Energy',
+    category: 'Logistics',
+    industryId: 'gas-distribution',
+    serviceType: ['Website', 'Web SaaS', 'Mobile App'],
+    description: 'A high-performance Next.js digital platform and operational suite engineered for TIGAS gas distribution operations—unifying customer refill portals, dealer onboarding, safety compliance, and dispatch workflows.',
+    heroImage: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1508873696983-2df5293cb395?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Digital LPG & industrial gas refill booking and dealer management portal',
+      'Barcoded cylinder lifecycle tracking & tare-weight verification logs',
+      'Automated route clustering for delivery vans & real-time ETA alerts',
+      'Statutory hydro-testing & safety audit compliance dashboard',
+      'High-conversion responsive corporate storefront & partner onboarding'
+    ],
+    techStack: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'PostgreSQL', 'Vercel'],
+    clientImpact: [
+      { metric: '0%', label: 'Cylinder Asset Loss' },
+      { metric: '-26%', label: 'Delivery Fuel Cost' },
+      { metric: '100%', label: 'Safety Audit Compliance' }
+    ],
+    architecture: {
+      client: 'Next.js App Router storefront & dealer operational console',
+      backend: 'TypeScript API services integrated with dispatch & tracking workflows',
+      database: 'Relational ledger tracking cylinder serials, dealers & refill orders',
+      aiCloud: 'Cloudflare CDN + Vercel Edge Network for sub-second response times'
+    },
+    isFlagship: true,
+    isRecent: true,
+    releaseDate: 'Dec 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/tigassite'
+  },
+
+  // 4. SAHAYA (AUTISM & CLINICAL CARE)
+  {
+    id: 'nistta-sahaya',
+    title: 'Sahaya — Clinical Autism Support',
+    tagline: 'Offline-First, Low-Sensory Clinical Care & Multimodal AI Platform',
+    domain: 'Clinical Applications & Patient Care',
+    category: 'Healthcare',
+    industryId: 'clinical-applications',
+    serviceType: ['Web SaaS', 'Mobile App', 'AI Automation'],
+    description: 'Sahaya is an independence-first, offline-first, low-sensory autism support platform built for children, parents, caregivers, and therapists—combining structured clinical skill-transfer workflows with multimodal AI & CCTV observation analytics.',
+    heroImage: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Low-sensory, distraction-free UI engineered for neurodivergent accessibility',
+      'Offline-first architecture ensuring uninterrupted therapy & caregiver logging',
+      'Multimodal AI & CCTV behavioral observation pipeline for therapist insights',
+      'Real-world skill transfer milestones connecting home caregivers & clinicians',
+      'Privacy-first clinical data governance & encrypted session records'
+    ],
+    techStack: ['TypeScript', 'React', 'Offline-First Sync', 'Multimodal AI', 'Computer Vision', 'Clinical Spec'],
+    clientImpact: [
+      { metric: 'Offline-First', label: 'Zero-Downtime Therapy' },
+      { metric: 'Low-Sensory', label: 'Neuro-Inclusive UX' },
+      { metric: 'Multimodal', label: 'AI Therapist Insights' }
+    ],
+    architecture: {
+      client: 'Low-sensory React/TypeScript progressive client with local-first IndexedDB storage',
+      backend: 'Clinical telemetry ingestion API & therapist collaboration engine',
+      database: 'Encrypted clinical milestone store with offline conflict resolution',
+      aiCloud: 'Multimodal AI & computer vision pipeline for behavioral progress analytics'
+    },
+    isFlagship: true,
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/sahaya'
+  },
+
+  // 5. APARTS360 (AUTONOMOUS HOUSING SOCIETY ERP)
+  {
+    id: 'nistta-aparts360',
+    title: 'Aparts360 — Autonomous Society ERP',
+    tagline: 'Multi-Tenant Housing Society OS with Autonomous AI Accounting & Gate Security',
+    domain: 'Housing Society Management',
+    category: 'Real Estate',
+    industryId: 'housing-society-management',
+    serviceType: ['Web SaaS', 'Mobile App', 'AI Automation'],
+    description: 'Aparts360 is a next-generation multi-tenant apartment & housing society ERP powered by autonomous AI agent pipelines. It reads bank transaction emails, reconciles maintenance dues automatically, tracks critical assets (lifts, pumps, generators), and streamlines community governance.',
+    heroImage: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Autonomous AI agent reading bank alert emails & auto-reconciling resident dues',
+      'Multi-tenant society isolation with automated monthly invoice & penalty engine',
+      'Critical asset lifecycle tracker for lifts, water pumps, DG sets & AMC schedules',
+      'Digital gate pass, visitor QR verification & domestic staff attendance logs',
+      'Democratic community governance: digital polls, notices, complaints & vendor payouts'
+    ],
+    techStack: ['Next.js 15', 'TypeScript', 'Tailwind CSS', 'AI Agent Pipelines', 'PostgreSQL', 'Supabase'],
+    clientImpact: [
+      { metric: '99.2%', label: 'Automated Dues Reconciliation' },
+      { metric: '85%', label: 'Less Treasurer Manual Work' },
+      { metric: 'Multi-Tenant', label: 'Enterprise Society Scale' }
+    ],
+    architecture: {
+      client: 'Next.js 15 resident portal, committee dashboard & security gate kiosk',
+      backend: 'Autonomous AI email-parsing & bank reconciliation agent pipeline',
+      database: 'Multi-tenant PostgreSQL ledger with strict double-entry accounting audit trails',
+      aiCloud: 'LLM-powered transaction matching & predictive asset maintenance alerts'
+    },
+    isFlagship: true,
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/Aparts360'
+  },
+
+  // 6. AROMACRAFT CAFE & BISTRO
+  {
+    id: 'nistta-aromacraft',
+    title: 'AromaCraft Artisanal Cafe & Bistro',
+    tagline: 'Enterprise Cafe OS: Table QR, KDS, Inventory, Wastage, Vendor POs & No-Code CMS',
+    domain: 'Cafe & Specialty Bistros',
+    category: 'Food & Beverage',
+    industryId: 'cafe',
+    serviceType: ['Web SaaS', 'Website', 'Mobile App'],
+    description: 'A full-featured enterprise web platform for single and multi-location artisanal cafes, roasteries, and bistros. Unifies table management, online QR menu, live queue, booking, Kitchen Display System (KDS), raw ingredient wastage tracking, vendor POs, POS billing, HR/Finance, and a built-in No-Code CMS.',
+    heroImage: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Contactless QR table ordering, live wait-queue & reservation management',
+      'Multi-station Kitchen Display System (KDS) & rapid POS counter billing',
+      'Recipe-level inventory deduction, wastage tracking & automated vendor POs',
+      'Integrated HR shifts, staff payroll & daily P&L finance reconciliation',
+      'Built-in No-Code CMS for instant menu, seasonal promo & theme updates'
+    ],
+    techStack: ['React 18', 'TypeScript', 'Tailwind CSS', 'Vite', 'POS & KDS Engine', 'No-Code CMS'],
+    clientImpact: [
+      { metric: '+35%', label: 'Faster Table Turnover' },
+      { metric: '-22%', label: 'Kitchen Ingredient Wastage' },
+      { metric: 'All-In-One', label: 'POS + KDS + HR + CMS' }
+    ],
+    architecture: {
+      client: 'Responsive React + TypeScript PWA for guests, barista KDS & manager backoffice',
+      backend: 'Real-time order state machine syncing table QR, KDS & POS billing',
+      database: 'Relational inventory, recipe BOM, vendor PO & financial ledger store',
+      aiCloud: 'Edge-cached storefront & no-code CMS publishing pipeline'
+    },
+    isFlagship: true,
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/cafe'
+  },
+
+  // 7. RR CONSTRUCTIONS & ENGINEERING WORKS
+  {
+    id: 'nistta-rr-constructions',
+    title: 'RR Constructions & Engineering',
+    tagline: 'Modern Civil Engineering Web Platform with Interactive Flyer & Cost Estimator',
+    domain: 'Constructions & Civil Contracting',
+    category: 'Real Estate',
+    industryId: 'constructions',
+    serviceType: ['Website', 'Web SaaS'],
+    description: 'A modern, high-performance engineering web platform and digital flyer showcase built with React 19, TypeScript, and Tailwind CSS for RR Constructions & Engineering Works—featuring interactive service accordions, project showcases, and an instant construction cost estimator.',
+    heroImage: 'https://images.unsplash.com/photo-1541888946425-d0fbb18f15f6?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Interactive civil & structural engineering service accordions',
+      'Built-in interactive project cost & material estimator for clients',
+      'Shareable digital flyer & company profile generator',
+      'High-conversion inquiry & tender consultation pipeline',
+      'Blazing-fast React 19 + Vite production bundle'
+    ],
+    techStack: ['React 19', 'TypeScript', 'Tailwind CSS', 'Vite', 'Lucide Icons'],
+    clientImpact: [
+      { metric: '99+', label: 'Lighthouse Performance' },
+      { metric: '3x', label: 'Faster Client Quote Scoping' },
+      { metric: 'Digital Flyer', label: 'Instant Lead Sharing' }
+    ],
+    architecture: {
+      client: 'React 19 + TypeScript + Tailwind CSS responsive web platform',
+      backend: 'Stateless estimator engine & automated inquiry webhook dispatcher',
+      database: 'Structured construction rate card & specification catalog',
+      aiCloud: 'Global CDN edge hosting with instant SSL & SEO schema'
+    },
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/rr-constructions-engineering-works'
+  },
+
+  // 8. GSR ENGINEERING SOLUTIONS
+  {
+    id: 'nistta-gsr-engineering',
+    title: 'GSR Engineering Solutions',
+    tagline: 'Industrial Engineering, Precision Fabrication & Infrastructure Portal',
+    domain: 'Industrial Engineering',
+    category: 'Engineering',
+    industryId: 'constructions',
+    serviceType: ['Website', 'Web SaaS'],
+    description: 'Enterprise corporate web platform and capability showcase for GSR Engineering Solutions—highlighting industrial fabrication, turnkey plant engineering, quality certifications, and B2B RFQ workflows.',
+    heroImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'B2B engineering capability matrix & precision fabrication showcase',
+      'Technical specification datasheets & compliance certification vault',
+      'Streamlined Request-for-Quote (RFQ) intake for industrial clients',
+      'Responsive dark/light industrial aesthetic built for desktop & mobile'
+    ],
+    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    clientImpact: [
+      { metric: 'B2B RFQ', label: 'Streamlined Tender Intake' },
+      { metric: '<1s', label: 'Global Page Load' },
+      { metric: '100%', label: 'Mobile Field Readiness' }
+    ],
+    architecture: {
+      client: 'React + TypeScript SPA optimized with Vite',
+      backend: 'Automated B2B RFQ & specification routing',
+      database: 'Typed engineering portfolio & certification catalog',
+      aiCloud: 'Edge-deployed static asset delivery'
+    },
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/gsr-engineering-solutions'
+  },
+
+  // 9. NUMAISH BAZAAR / EXHIBITION HUB
+  {
+    id: 'nistta-exhibition-hub',
+    title: 'Numaish Bazaar 2027 (Exhibition Hub)',
+    tagline: 'Mobile-First Exhibition PWA: Digital Stall Onboarding, Interactive Map & Ordering',
+    domain: 'Retail & Large-Scale Events',
+    category: 'Retail',
+    industryId: 'grocery',
+    serviceType: ['Mobile App', 'Web SaaS', 'Website'],
+    description: 'A trendy, mobile-first Progressive Web App (PWA) engineered for the All India Industrial Exhibition Society. Replaces legacy PDF stall forms with a digital onboarding pipeline, daily live story drops, an interactive grounds map, and zero-waiting stall pickup or delivery.',
+    heroImage: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'End-to-end digital exhibitor stall application & allotment pipeline',
+      'Interactive exhibition grounds map with stall navigation & category search',
+      'Daily live exhibitor story drops & flash deal broadcasts',
+      'Zero-waiting QR stall pickup & hyperlocal home delivery ordering'
+    ],
+    techStack: ['TypeScript', 'React PWA', 'Tailwind CSS', 'Interactive Maps', 'Vite'],
+    clientImpact: [
+      { metric: '100%', label: 'Paperless Stall Onboarding' },
+      { metric: 'Zero-Wait', label: 'QR Pickup & Delivery' },
+      { metric: 'PWA', label: 'App-Like Mobile Experience' }
+    ],
+    architecture: {
+      client: 'Mobile-first Progressive Web App (PWA) with offline map caching',
+      backend: 'Stall allotment workflow & live order routing API',
+      database: 'Exhibitor directory, stall geo-coordinates & live inventory store',
+      aiCloud: 'CDN-backed media & story delivery network'
+    },
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/exhibition-hub'
+  },
+
+  // 10. EXCELICARE WEBSITE
+  {
+    id: 'nistta-excelicare',
+    title: 'Excelicare Healthcare Platform',
+    tagline: 'Enterprise Healthcare Web Presence, WordPress Integration & Lead Workflows',
+    domain: 'Hospital & Clinical IT',
+    category: 'Healthcare',
+    industryId: 'hospital-management',
+    serviceType: ['Website', 'Web SaaS'],
+    description: 'Production healthcare enterprise website and CMS integration for Excelicare—featuring clean clinical information architecture, WordPress handover workflows, secure form submission handlers, and automated deployment pipelines.',
+    heroImage: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Enterprise healthcare product & clinical solution architecture',
+      'Seamless static-to-WordPress CMS handover & theme integration',
+      'Hardened form submission handlers & HIPAA-conscious lead capture',
+      'Automated CI/CD deployment workflows & SEO optimization'
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'WordPress CMS', 'CI/CD Pipelines'],
+    clientImpact: [
+      { metric: '98+', label: 'Core Web Vitals Score' },
+      { metric: 'CMS Ready', label: 'Seamless WordPress Handover' },
+      { metric: 'Zero-Downtime', label: 'Automated Deployments' }
+    ],
+    architecture: {
+      client: 'Standards-compliant semantic HTML5/CSS3 & WordPress custom theme',
+      backend: 'Hardened form handler endpoints & WordPress REST integration',
+      database: 'MySQL / WordPress CMS content repository',
+      aiCloud: 'Automated build, minification & deployment workflow'
+    },
+    isRecent: true,
+    releaseDate: 'Nov 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/excelicare-website'
+  },
+
+  // 11. WEBKITFX V2 & NS HANDLOOMS
+  {
+    id: 'nistta-webkitfx',
+    title: 'WebkitFx v2 & NS Handlooms',
+    tagline: 'JSON-Driven UI Core Engine, React Renderer & Artisanal Saree E-Commerce',
+    domain: 'Retail & E-Commerce Engines',
+    category: 'Retail',
+    industryId: 'grocery',
+    serviceType: ['Web SaaS', 'Website'],
+    description: 'A proprietary JSON-driven UI core engine and React renderer powering rapid e-commerce storefronts—including the NS Handlooms & Sarees digital commerce platform with dynamic catalog rendering and instant theme composition.',
+    heroImage: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80'
+    ],
+    features: [
+      'Declarative JSON core engine rendering full React storefronts dynamically',
+      'High-resolution artisanal saree & handloom catalog with instant filtering',
+      'Composable design tokens & multi-brand white-label theming',
+      'Lightweight runtime with rapid iteration from JSON spec to live UI'
+    ],
+    techStack: ['TypeScript', 'React', 'JSON Core Engine', 'Tailwind CSS', 'Vite'],
+    clientImpact: [
+      { metric: '5x', label: 'Faster Storefront Launches' },
+      { metric: 'JSON-Driven', label: 'Dynamic UI Renderer' },
+      { metric: 'White-Label', label: 'Multi-Brand Ready' }
+    ],
+    architecture: {
+      client: 'React renderer consuming declarative JSON UI schemas',
+      backend: 'Catalog & schema API serving brand-specific storefront configs',
+      database: 'Structured product SKU, weave & pricing catalog',
+      aiCloud: 'Edge CDN asset optimization for high-res textile photography'
+    },
+    isRecent: true,
+    releaseDate: 'Dec 2026',
+    repoUrl: 'https://github.com/SureshMateti-works25/webkitfxv2_May26'
+  },
+
+  // ============================================================================
+  // CORE DOMAIN FLAGSHIP SUITES
+  // ============================================================================
+
+  // 12. HOSPITAL MANAGEMENT
   {
     id: 'nistta-carematrix',
     title: 'Nistta CareMatrix EHR',
@@ -11,9 +439,8 @@ export const applicationsData: Application[] = [
     industryId: 'hospital-management',
     serviceType: ['Web SaaS', 'Mobile App', 'AI Automation'],
     description: 'CareMatrix is an enterprise hospital operating system orchestrating patient IPD/OPD journeys, floor-wise visual bed matrix, intensive care telemetry feeds, emergency triage prioritization, and insurance TPA cashless authorization.',
-    heroImage: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
-      'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80'
     ],
     features: [
@@ -38,7 +465,7 @@ export const applicationsData: Application[] = [
     isFlagship: true
   },
 
-  // 2. CLINIC MANAGEMENT
+  // 13. CLINIC MANAGEMENT
   {
     id: 'nistta-omniclinic',
     title: 'Nistta OmniClinic MedDesk',
@@ -75,7 +502,7 @@ export const applicationsData: Application[] = [
     isFlagship: false
   },
 
-  // 3. CLINICAL APPLICATIONS & LABS
+  // 14. CLINICAL APPLICATIONS & LABS
   {
     id: 'nistta-labpulse',
     title: 'Nistta LabPulse LIMS',
@@ -111,43 +538,7 @@ export const applicationsData: Application[] = [
     isFlagship: false
   },
 
-  // 4. PATIENT ENGAGEMENT
-  {
-    id: 'nistta-vitallink',
-    title: 'Nistta VitalLink Patient Portal',
-    tagline: 'Telehealth, Wearable Health Sync & Interactive Patient Engagement',
-    domain: 'Patient Engagement',
-    category: 'Healthcare',
-    industryId: 'patient-engagement',
-    serviceType: ['Mobile App', 'Website', 'AI Automation'],
-    description: 'VitalLink is an award-winning patient empowerment mobile application that enables individuals to consult specialists via HD WebRTC video, sync Apple Health / Google Fit vitals, schedule lab home collections, and receive AI-driven triage advice.',
-    heroImage: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Encrypted end-to-end HD video doctor consultation with in-call file exchange',
-      'Biometric integration syncing blood pressure, blood sugar, and SpO2 from wearables',
-      'Smart pill dispenser alerts with gamified compliance streaks and rewards',
-      'AI triage symptom assessment powered by fine-tuned clinical medical models',
-      'Family health locker with permission-based record sharing between relatives'
-    ],
-    techStack: ['Flutter (iOS/Android)', 'WebRTC', 'Node.js', 'FastAPI', 'Redis', 'Firebase'],
-    clientImpact: [
-      { metric: '74%', label: 'Boost in Medicine Adherence' },
-      { metric: '4.9 ★', label: 'App Store Rating across 180k users' },
-      { metric: '-31%', label: 'Unplanned Hospital Readmissions' }
-    ],
-    architecture: {
-      client: 'Flutter cross-platform application with native Apple HealthKit & Android Health Connect sync',
-      backend: 'Node.js WebRTC signaling server + Python FastAPI for AI triage logic',
-      database: 'MongoDB Atlas with encrypted medical document storage in Supabase',
-      aiCloud: 'Self-hosted LLM fine-tuned on clinical guidelines with zero data leak guarantees'
-    },
-    isFlagship: true
-  },
-
-  // 5. REAL ESTATE & BUILDERS
+  // 15. REAL ESTATE & BUILDERS
   {
     id: 'nistta-propnex',
     title: 'Nistta PropNex 3D',
@@ -183,192 +574,48 @@ export const applicationsData: Application[] = [
     isFlagship: true
   },
 
-  // 6. PROPERTY DEALERS & BROKERS
-  {
-    id: 'nistta-brokerdesk',
-    title: 'Nistta BrokerDesk CRM',
-    tagline: 'Smart Broker Matchmaking, Lead Pipeline & Instant PDF Brochures',
-    domain: 'Property Dealers',
-    category: 'Real Estate',
-    industryId: 'property-dealers',
-    serviceType: ['Mobile App', 'Web SaaS'],
-    description: 'Built specifically for high-volume property dealers and commercial real estate brokers. Automatically pairs buyer budgets with verified seller properties, sends branded WhatsApp PDFs in 2 seconds, and calculates commission splits.',
-    heroImage: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Intelligent matching engine pairing client preferences with seller inventory',
-      '1-click branded brochure builder outputting photo watermarks and floor plan sheets',
-      'Interactive deal pipeline board with stage-based commission tracking',
-      'WhatsApp Business API integration for automated follow-ups and viewing schedules',
-      'Map view of all active property listings in the broker territory'
-    ],
-    techStack: ['React Native', 'Node.js', 'PostgreSQL', 'Puppeteer (PDF Engine)', 'AWS S3'],
-    clientImpact: [
-      { metric: '2.4x', label: 'Faster Deal Close Rate' },
-      { metric: '98%', label: 'Lead Follow-up Rate' },
-      { metric: '2 sec', label: 'Branded Brochure Generation' }
-    ],
-    architecture: {
-      client: 'React Native mobile application for on-the-go property agents',
-      backend: 'Node.js Express with automated headless browser for PDF generation',
-      database: 'PostgreSQL with full-text search indexing on location and amenities',
-      aiCloud: 'AWS ECS with automated WhatsApp webhook listeners'
-    },
-    isFlagship: false
-  },
-
-  // 7. CONSTRUCTIONS & CIVIL CONTRACTING
-  {
-    id: 'nistta-civicbuild',
-    title: 'Nistta CivicBuild SiteOS',
-    tagline: 'Construction Daily Progress Reports, BOQ Tracking & Material Audits',
-    domain: 'Constructions',
-    category: 'Real Estate',
-    industryId: 'constructions',
-    serviceType: ['Mobile App', 'Web SaaS'],
-    description: 'CivicBuild connects construction head offices with on-site supervisors. Features offline-capable Daily Progress Reports (DPR), GPS-stamped photo logs, steel and cement consumption audits, and contractor milestone measurement books.',
-    heroImage: 'https://images.unsplash.com/photo-1541888946425-d0fbb18f15f6?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'GPS-verified Daily Progress Report (DPR) with offline photo uploads',
-      'Real-time Bill of Quantities (BOQ) variance tracking against material purchases',
-      'Sub-contractor digital Measurement Book (MB) with hierarchical approvals',
-      'Equipment and heavy machinery rental logbook with fuel tracking',
-      'Health, Safety & Environment (HSE) incident logging with corrective action alerts'
-    ],
-    techStack: ['Flutter', 'Python FastAPI', 'PostgreSQL', 'MinIO Object Storage', 'Docker'],
-    clientImpact: [
-      { metric: '-24%', label: 'Reduction in Material Wastage' },
-      { metric: '100%', label: 'GPS-Verified Site Progress' },
-      { metric: '5x', label: 'Faster Contractor Payment Clearances' }
-    ],
-    architecture: {
-      client: 'Flutter mobile application with offline SQLite database and image compression',
-      backend: 'Python FastAPI with automated async task worker queue (Celery)',
-      database: 'PostgreSQL with strict audit logs and cryptographic signature verification',
-      aiCloud: 'Self-hosted Docker swarm on dedicated Linux infrastructure'
-    },
-    isFlagship: false
-  },
-
-  // 8. HOUSING SOCIETY MANAGEMENT
-  {
-    id: 'nistta-mysociety',
-    title: 'Nistta MySociety GatePass',
-    tagline: 'Gated Community Gate Security, Maintenance Invoicing & Resident Perks',
-    domain: 'Housing Society Management',
-    category: 'Real Estate',
-    industryId: 'housing-society-management',
-    serviceType: ['Mobile App', 'Web SaaS'],
-    description: 'MySociety is a modern community management ecosystem deployed across 250+ apartment complexes. Delivers instantaneous visitor passcodes, guard intercom VoIP calling, automated society maintenance dues billing, and clubhouse facility reservations.',
-    heroImage: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'One-tap resident approval for delivery agents, guests, and daily household staff',
-      'Automatic license plate recognition (ALPR) camera integration for resident cars',
-      'Automated maintenance billing with integrated UPI payment & zero delay receipts',
-      'Clubhouse, badminton court, and banquet hall slot booking with deposit logic',
-      'Digital society noticeboard with poll voting and emergency SOS broadcast'
-    ],
-    techStack: ['React Native', 'WebSockets', 'Go (Golang)', 'PostgreSQL', 'Redis Pub/Sub', 'AWS'],
-    clientImpact: [
-      { metric: '99.2%', label: 'On-Time Dues Collection' },
-      { metric: '8 sec', label: 'Average Visitor Verification' },
-      { metric: '250+', label: 'Residential Societies Powered' }
-    ],
-    architecture: {
-      client: 'React Native resident app + Android kiosk app for security gates',
-      backend: 'High-concurrency Golang microservices with Redis Pub/Sub for sub-100ms notifications',
-      database: 'PostgreSQL with multi-tenant schema partitioning per residential society',
-      aiCloud: 'AWS ECS with Twilio Voice WebRTC for guard-to-resident intercom fallback'
-    },
-    isFlagship: true
-  },
-
-  // 9. SALOON & HAIR STUDIOS
+  // 16. SALOON & HAIR STUDIOS
   {
     id: 'nistta-glowcraft',
     title: 'Nistta GlowCraft Salon OS',
     tagline: 'Smart Stylist Chair Calendar, Chemical Inventory & Client Hair History',
-    domain: 'Saloon',
+    domain: 'Saloon & Nail Studios',
     category: 'Lifestyle',
     industryId: 'saloon',
     serviceType: ['Mobile App', 'Web SaaS'],
-    description: 'GlowCraft elevates high-end salons and barbershops with multi-chair visual appointment calendars, customer hair color formula records, stylist incentive commission calculators, and automated 30-day WhatsApp rebooking.',
+    description: 'GlowCraft elevates high-end salons, nail studios, and barbershops with multi-chair visual appointment calendars, customer hair & nail art records, stylist incentive commission calculators, and automated 30-day WhatsApp rebooking.',
     heroImage: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80'
     ],
     features: [
       'Interactive drag-and-drop chair booking timeline showing stylist availability',
-      'Client digital hair profile: formula ratios, allergy warnings, and before/after photos',
+      'Client digital profile: hair color formulas, nail art lookbooks & allergy notes',
       'Automated stylist tiered commission calculation based on daily services completed',
-      'Inventory depletion tracking for expensive keratin, balayage, and color bottles',
-      'WhatsApp automated rebooking engine targeting clients exactly 28 days post-visit'
+      'Inventory depletion tracking for expensive keratin, gel & color bottles',
+      'WhatsApp automated rebooking engine targeting clients 28 days post-visit'
     ],
     techStack: ['React 19', 'Next.js', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'Vercel'],
     clientImpact: [
       { metric: '96%', label: 'Weekend Chair Utilization' },
       { metric: '+42%', label: 'Client Retention Improvement' },
-      { metric: '-18%', label: 'Color Product Wastage' }
+      { metric: '-18%', label: 'Product Wastage' }
     ],
     architecture: {
       client: 'React 19 touch-optimized iPad POS interface and client mobile web booking',
       backend: 'Node.js serverless functions with scheduled cron jobs for rebooking triggers',
       database: 'PostgreSQL with Supabase real-time subscriptions for instant calendar updates',
-      aiCloud: 'Vercel Edge Network with Cloudinary for client hair transformation photo storage'
+      aiCloud: 'Vercel Edge Network with Cloudinary for transformation photo storage'
     },
     isFlagship: false
   },
 
-  // 10. NAIL STUDIOS & AESTHETIC LOUNGES
-  {
-    id: 'nistta-nailvogue',
-    title: 'Nistta NailVogue Studio',
-    tagline: 'Interactive Nail Art Visualizer, Artist Portfolios & Tiered Booking',
-    domain: 'Nail Studio',
-    category: 'Lifestyle',
-    industryId: 'nail-studio',
-    serviceType: ['Mobile App', 'Website'],
-    description: 'NailVogue is a visual-first booking and studio management app for bespoke nail art, gel extensions, and aesthetic bars. Features interactive shade visualizers, artist portfolio galleries, and mandatory booking deposits.',
-    heroImage: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Interactive visual nail art menu with clear tier pricing based on complexity',
-      'Mandatory appointment deposit engine eliminating expensive no-show slots',
-      'Nail artist digital lookbook allowing clients to choose their favorite technician',
-      'Gel extension duration countdown with safe soak-off reminders',
-      'Loyalty VIP tiers with free nail gem perks and referral incentives'
-    ],
-    techStack: ['React 19', 'Tailwind CSS', 'Node.js', 'MongoDB', 'Stripe', 'AWS S3'],
-    clientImpact: [
-      { metric: '-85%', label: 'Cut in Client No-Shows' },
-      { metric: '+34%', label: 'Average Ticket Value' },
-      { metric: '94%', label: 'Technician Schedule Fill Rate' }
-    ],
-    architecture: {
-      client: 'React mobile-responsive web app with dynamic canvas nail color preview',
-      backend: 'Node.js microservices with Stripe webhook listeners for instant deposits',
-      database: 'MongoDB with high-resolution image metadata and artist review ratings',
-      aiCloud: 'AWS CloudFront for fast image delivery across worldwide nail design trends'
-    },
-    isFlagship: false
-  },
-
-  // 11. GYM & FITNESS CENTERS
+  // 17. GYM & FITNESS CENTERS
   {
     id: 'nistta-pulsefit',
     title: 'Nistta PulseFit Club OS',
     tagline: 'Biometric Turnstile Access, Auto-Debit Memberships & Trainer Workouts',
-    domain: 'Gym',
+    domain: 'Gym & Fitness',
     category: 'Lifestyle',
     industryId: 'gym',
     serviceType: ['Mobile App', 'Web SaaS', 'AI Automation'],
@@ -399,151 +646,7 @@ export const applicationsData: Application[] = [
     isFlagship: false
   },
 
-  // 12. CAFE & BISTROS
-  {
-    id: 'nistta-aromaflow',
-    title: 'Nistta AromaFlow Cafe POS',
-    tagline: 'Table QR Ordering, Barista Kitchen Display System & Split Billing',
-    domain: 'Cafe',
-    category: 'Food & Beverage',
-    industryId: 'cafe',
-    serviceType: ['Web SaaS', 'Mobile App', 'Website'],
-    description: 'AromaFlow is crafted for bustling specialty cafes and artisan coffee roasters. Guests scan a table QR code to customize their roasts and split bills, while baristas receive color-coded tickets on a Kitchen Display System (KDS).',
-    heroImage: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Contactless table QR ordering with deep milk/syrup modifier customization',
-      'Barista Kitchen Display System (KDS) with sound chimes and prep timer badges',
-      'Instant group split billing with individual Apple Pay / Google Pay / UPI checkout',
-      'Digital stamp card loyalty that tracks every 10th coffee free automatically',
-      'Live roasted bean inventory subtraction per espresso shot pulled'
-    ],
-    techStack: ['React 19', 'WebSockets', 'Go (Golang)', 'PostgreSQL', 'Tailwind CSS', 'Square / Stripe'],
-    clientImpact: [
-      { metric: '+35%', label: 'Faster Table Turnover' },
-      { metric: '0.1%', label: 'Order Modifier Error Rate' },
-      { metric: '64%', label: 'Direct Orders (Zero Aggregator Fee)' }
-    ],
-    architecture: {
-      client: 'Ultra-lightweight React PWA for guests + Android tablet KDS app for baristas',
-      backend: 'High-throughput Go server maintaining persistent WebSockets for live kitchen tickets',
-      database: 'PostgreSQL with TimescaleDB for analyzing coffee sales trends by hour',
-      aiCloud: 'Cloudflare Workers and Edge KV for zero-latency menu loading'
-    },
-    isFlagship: true
-  },
-
-  // 13. GROCERY & QUICK COMMERCE
-  {
-    id: 'nistta-freshcart',
-    title: 'Nistta FreshCart Supermart',
-    tagline: 'Hyperlocal Grocery Storefront, Dark Store Picking & Delivery App',
-    domain: 'Grocery',
-    category: 'Retail',
-    industryId: 'grocery',
-    serviceType: ['Mobile App', 'Web SaaS', 'AI Automation'],
-    description: 'FreshCart powers independent supermarkets and quick commerce dark stores. Synchronizes physical shelf barcodes with mobile customer apps, optimizes warehouse picking paths, and tracks delivery couriers in real time.',
-    heroImage: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Real-time physical POS and online stock synchronization with zero overselling',
-      'Warehouse picker mobile app with optimal aisle route traversal sorting',
-      'Delivery agent mobile app with turn-by-turn navigation and OTP handoff',
-      'Perishable fruit and dairy shelf-life countdown with dynamic flash discount sales',
-      'Customer re-order cart populated with previously purchased weekly essentials'
-    ],
-    techStack: ['Flutter', 'Node.js', 'PostgreSQL', 'Redis', 'Google Maps API', 'Firebase'],
-    clientImpact: [
-      { metric: '3.5 min', label: 'Average Warehouse Picking Time' },
-      { metric: '99.8%', label: 'Inventory Match Accuracy' },
-      { metric: '-30%', label: 'Fresh Produce Spoilage Loss' }
-    ],
-    architecture: {
-      client: 'Flutter cross-platform apps for customer shopping, warehouse picking, and delivery couriers',
-      backend: 'Node.js microservices with distributed Redis queue for order dispatching',
-      database: 'PostgreSQL with spatial PostGIS querying for delivery geo-fencing',
-      aiCloud: 'Google Cloud Platform with auto-scaling Kubernetes cluster'
-    },
-    isFlagship: false
-  },
-
-  // 14. GAS DISTRIBUTION & UTILITIES
-  {
-    id: 'nistta-vayugas',
-    title: 'Nistta VayuGas Distribution OS',
-    tagline: 'LPG Cylinder Barcoding, Delivery Route Clustering & Safety Audits',
-    domain: 'Gas Distribution',
-    category: 'Logistics',
-    industryId: 'gas-distribution',
-    serviceType: ['Mobile App', 'Web SaaS', 'AI Automation'],
-    description: 'VayuGas is an industrial software platform engineered for LPG, medical oxygen, and industrial gas agencies. Every cylinder is barcoded to monitor tare weight, test dates, and returns, with AI route clustering cutting delivery vehicle fuel costs.',
-    heroImage: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1508873696983-2df5293cb395?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Barcoded cylinder life-cycle tracking preventing asset loss and theft',
-      'AI algorithm clustering deliveries into optimal geographic vehicle routes',
-      'Delivery driver mobile app recording cylinder serial numbers upon handover',
-      'Statutory pressure testing schedule alerts compliant with petroleum safety rules',
-      'Customer refill booking app with real-time delivery truck arrival ETA'
-    ],
-    techStack: ['Flutter', 'Python FastAPI', 'PostgreSQL', 'OR-Tools (Routing)', 'Docker'],
-    clientImpact: [
-      { metric: '0%', label: 'Cylinder Asset Loss' },
-      { metric: '-26%', label: 'Vehicle Delivery Fuel Costs' },
-      { metric: '100%', label: 'Statutory Safety Compliance' }
-    ],
-    architecture: {
-      client: 'Rugged Flutter Android app with offline barcode scanning camera library',
-      backend: 'Python FastAPI integrating Google OR-Tools for traveling salesperson routing optimization',
-      database: 'PostgreSQL with partitioning on millions of historic cylinder serial scans',
-      aiCloud: 'Dockerized microservices hosted on high-reliability cloud servers'
-    },
-    isFlagship: true
-  },
-
-  // 15. TRANSPORT AGENCY & CARGO FREIGHT
-  {
-    id: 'nistta-fleettransit',
-    title: 'Nistta FleetTransit 360',
-    tagline: 'Consignment Bilty (LR), Fleet Telematics & Trip Profitability TMS',
-    domain: 'Transport Agency',
-    category: 'Logistics',
-    industryId: 'transport-agency',
-    serviceType: ['Web SaaS', 'Mobile App'],
-    description: 'FleetTransit is a complete freight and transport agency management system. From generating GST-compliant digital Lorry Receipts (LR/Bilty) to monitoring driver diesel cards and collecting digital proof-of-delivery (POD), it secures agency margins.',
-    heroImage: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80'
-    ],
-    features: [
-      'Sub-10 second digital Lorry Receipt (LR / Bilty) generator with GST e-Way bill sync',
-      'Driver mobile app uploading signed stamped Proof of Delivery (POD) photos',
-      'GPS vehicle tracking with automated geofence entry and exit timestamping',
-      'Trip advance, diesel card balance, and toll expense automated reconciliation',
-      'Shipper self-service consignment tracking portal with live status updates'
-    ],
-    techStack: ['React', 'Next.js', 'Node.js', 'PostgreSQL', 'Fastag API', 'AWS'],
-    clientImpact: [
-      { metric: 'Same-Day', label: 'Client Freight Invoicing' },
-      { metric: '-19%', label: 'Diesel Card Leakage' },
-      { metric: '-33%', label: 'Empty Return Transit Miles' }
-    ],
-    architecture: {
-      client: 'React web dashboard for transport dispatchers + React Native driver mobile app',
-      backend: 'Node.js TypeScript API connecting with national FASTag and Vahan portal APIs',
-      database: 'PostgreSQL with TimescaleDB for storing vehicle GPS telematics points',
-      aiCloud: 'AWS Lambda for on-demand PDF Bilty rendering and S3 document archival'
-    },
-    isFlagship: false
-  },
-
-  // 16. SCHOOL MANAGEMENT
+  // 18. SCHOOL MANAGEMENT
   {
     id: 'nistta-edusphere',
     title: 'Nistta EduSphere Campus OS',
@@ -579,7 +682,7 @@ export const applicationsData: Application[] = [
     isFlagship: false
   },
 
-  // 17. ENTERPRISE AI SERVICES
+  // 19. ENTERPRISE AI SERVICES
   {
     id: 'nistta-cogagent',
     title: 'Nistta CogAgent AI Foundry',

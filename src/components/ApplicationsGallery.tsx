@@ -25,16 +25,19 @@ export const ApplicationsGallery: React.FC<ApplicationsGalleryProps> = ({
   const { theme } = useTheme();
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [selectedService, setSelectedService] = useState<string>('All');
+  const [onlyRecent, setOnlyRecent] = useState<boolean>(false);
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   const categories = [
     'All',
     'Healthcare',
     'Real Estate',
-    'Lifestyle',
+    'Logistics',
+    'CRM & Automation',
     'Food & Beverage',
     'Retail',
-    'Logistics',
+    'Engineering',
+    'Lifestyle',
     'Education',
     'AI Tools'
   ];
@@ -51,6 +54,11 @@ export const ApplicationsGallery: React.FC<ApplicationsGalleryProps> = ({
     return applicationsData.filter(app => {
       // If external industry filter is active
       if (selectedIndustryFilter && app.industryId !== selectedIndustryFilter) {
+        return false;
+      }
+
+      // Recent filter
+      if (onlyRecent && !app.isRecent) {
         return false;
       }
 
@@ -77,7 +85,7 @@ export const ApplicationsGallery: React.FC<ApplicationsGalleryProps> = ({
 
       return true;
     });
-  }, [selectedCategory, selectedService, searchQuery, selectedIndustryFilter]);
+  }, [selectedCategory, selectedService, onlyRecent, searchQuery, selectedIndustryFilter]);
 
   return (
     <section id="applications" className="py-24 relative overflow-hidden">
@@ -147,7 +155,20 @@ export const ApplicationsGallery: React.FC<ApplicationsGalleryProps> = ({
 
             {/* SERVICE TYPE SELECTOR */}
             <div className="flex items-center gap-2 self-start sm:self-auto overflow-x-auto w-full sm:w-auto pb-2 sm:pb-0">
-              <span className="text-xs font-bold text-slate-400 flex items-center gap-1 shrink-0">
+              <button
+                type="button"
+                onClick={() => setOnlyRecent(prev => !prev)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap transition-all border ${
+                  onlyRecent
+                    ? 'bg-emerald-600 text-white border-emerald-500 shadow-md'
+                    : theme === 'light'
+                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100'
+                    : 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30 hover:bg-emerald-500/20'
+                }`}
+              >
+                ★ Recent Releases (2026)
+              </button>
+              <span className="text-xs font-bold text-slate-400 flex items-center gap-1 shrink-0 ml-1">
                 <SlidersHorizontal className="w-3.5 h-3.5" />
                 <span>Platform:</span>
               </span>
@@ -228,7 +249,12 @@ export const ApplicationsGallery: React.FC<ApplicationsGalleryProps> = ({
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
                     
                     {/* TOP BADGES */}
-                    <div className="absolute top-4 left-4 flex flex-wrap gap-1.5">
+                    <div className="absolute top-4 left-4 flex flex-wrap gap-1.5 max-w-[65%]">
+                      {app.isRecent && (
+                        <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-lg">
+                          ● {app.releaseDate || 'Recent'}
+                        </span>
+                      )}
                       {app.isFlagship && (
                         <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-lg">
                           ★ Flagship

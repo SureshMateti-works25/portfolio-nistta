@@ -50,8 +50,13 @@ export const AppDetailModal: React.FC<AppDetailModalProps> = ({ app, onClose, on
               <Code2 className="w-5 h-5" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <h3 className="text-xl sm:text-2xl font-black tracking-tight">{app.title}</h3>
+                {app.isRecent && (
+                  <span className="px-2 py-0.5 rounded-full text-[9px] font-black uppercase bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">
+                    ● {app.releaseDate || 'Recent'}
+                  </span>
+                )}
                 {app.isFlagship && (
                   <span className="px-2 py-0.5 rounded-full text-[9px] font-black uppercase bg-amber-500/20 text-amber-400 border border-amber-500/30">
                     Flagship System
@@ -314,6 +319,20 @@ export const AppDetailModal: React.FC<AppDetailModalProps> = ({ app, onClose, on
           </div>
 
           <div className="flex items-center gap-3 w-full sm:w-auto">
+            {app.repoUrl && (
+              <a
+                href={app.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`px-4 py-2.5 rounded-xl font-bold text-xs border transition-all text-center ${
+                  theme === 'light'
+                    ? 'bg-white border-slate-300 text-slate-700 hover:bg-slate-100'
+                    : 'bg-white/5 border-white/15 text-slate-200 hover:bg-white/10'
+                }`}
+              >
+                GitHub Repo
+              </a>
+            )}
             <button
               type="button"
               onClick={() => { onClose(); onOpenEstimator(); }}

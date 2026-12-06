@@ -14,6 +14,7 @@ import { Footer } from './components/Footer';
 import { AppDetailModal } from './components/AppDetailModal';
 import { CostEstimatorModal } from './components/CostEstimatorModal';
 import { QuickSearchModal } from './components/QuickSearchModal';
+import { EmailFlyerModal } from './components/EmailFlyerModal';
 import { applicationsData } from './data/applicationsData';
 import { CheckCircle2, X } from 'lucide-react';
 import './App.css';
@@ -23,6 +24,7 @@ const PortfolioContent: React.FC = () => {
   // Modals & Navigation state
   const [selectedAppId, setSelectedAppId] = useState<string | null>(null);
   const [isEstimatorOpen, setIsEstimatorOpen] = useState(false);
+  const [isFlyerOpen, setIsFlyerOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [selectedIndustryFilter, setSelectedIndustryFilter] = useState<string | null>(null);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -71,6 +73,7 @@ const PortfolioContent: React.FC = () => {
       <Navbar
         onOpenSearch={() => setIsSearchOpen(true)}
         onOpenEstimator={() => setIsEstimatorOpen(true)}
+        onOpenFlyer={() => setIsFlyerOpen(true)}
         onNavigate={handleNavigate}
       />
 
@@ -80,6 +83,7 @@ const PortfolioContent: React.FC = () => {
         {/* HERO SECTION */}
         <Hero
           onOpenEstimator={() => setIsEstimatorOpen(true)}
+          onOpenFlyer={() => setIsFlyerOpen(true)}
           onNavigate={handleNavigate}
           onSelectApp={handleSelectApp}
         />
@@ -156,6 +160,13 @@ const PortfolioContent: React.FC = () => {
         onSelectApp={handleSelectApp}
         onSelectIndustry={handleSelectIndustry}
         onNavigate={handleNavigate}
+      />
+
+      {/* MODAL 4: ENTERPRISE DIGITAL FLYER & EMAIL STUDIO */}
+      <EmailFlyerModal
+        isOpen={isFlyerOpen}
+        onClose={() => setIsFlyerOpen(false)}
+        onSuccessToast={showToast}
       />
 
       {/* FLOATING SUCCESS TOAST NOTIFICATION */}

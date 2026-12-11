@@ -39,7 +39,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onSuccessToast }
     setTimeout(() => {
       setIsSubmitting(false);
       setSubmitted(true);
-      onSuccessToast('Thank you! Your inquiry has been routed to our Lead Solution Architect. We will reach out within 4 business hours.');
+      onSuccessToast('Thank you! Your inquiry has been routed to our Lead Solution Architect. We will reach out within 24 hours.');
     }, 1200);
   };
 
@@ -100,7 +100,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onSuccessToast }
                   </div>
                   <div>
                     <div className="text-[11px] font-bold text-slate-400 uppercase">Consultation Hotline & WhatsApp</div>
-                    <div className="font-bold">+1 (800) 840-NISTTA / +91 (80) 4920-NIST</div>
+                    <a
+                      href="https://wa.me/917816058810"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-bold hover:text-indigo-400 transition-colors"
+                    >
+                      +91 7816058810
+                    </a>
                   </div>
                 </div>
 
@@ -110,7 +117,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onSuccessToast }
                   </div>
                   <div>
                     <div className="text-[11px] font-bold text-slate-400 uppercase">Response SLA</div>
-                    <div className="font-bold text-emerald-400">Under 4 Hours Guaranteed</div>
+                    <div className="font-bold text-emerald-400">Under 24 Hours Guaranteed</div>
                   </div>
                 </div>
 
@@ -120,7 +127,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onSuccessToast }
                   </div>
                   <div>
                     <div className="text-[11px] font-bold text-slate-400 uppercase">Delivery Hubs</div>
-                    <div className="font-medium">San Francisco &bull; London &bull; Singapore &bull; Bengaluru</div>
+                    <div className="font-medium">San Francisco &bull; London &bull; Hyderabad</div>
                   </div>
                 </div>
 
